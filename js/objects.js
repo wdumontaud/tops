@@ -8,6 +8,7 @@ const Objects=(()=>{
   const svgDoc=`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/><path d="M9 12h6M9 16h6"/></svg>`;
   const svgConf=`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M12 16v3M8.5 21l3.5-2 3.5 2"/></svg>`;
   const svgMembers=`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 20c.6-3.4 2.8-5 5.5-5s4.9 1.6 5.5 5"/><circle cx="17" cy="9" r="2.4"/><path d="M16 15.2c2.4.2 4 1.7 4.5 4.3"/></svg>`;
+  const svgHelp=`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.4 9.3a2.7 2.7 0 1 1 3.9 2.5c-.9.5-1.3 1-1.3 2"/><path d="M12 17h.01"/></svg>`;
   const svgGitlab=`<svg viewBox="0 0 24 24"><path fill="#E24329" d="M12 21.4 8.7 10H3.6L12 21.4z"/><path fill="#FC6D26" d="M12 21.4 8.7 10h6.6L12 21.4z"/><path fill="#FCA326" d="M3.6 10 2.5 13.4c-.1.3 0 .7.3.9l9.2 6.7L3.6 10z"/><path fill="#E24329" d="M3.6 10h5.1L6.1 3.6c-.1-.4-.6-.4-.7 0L3.6 10z"/><path fill="#FC6D26" d="M12 21.4l3.3-11.4h5.1L12 21.4z"/><path fill="#FCA326" d="M20.4 10l1.1 3.4c.1.3 0 .7-.3.9L12 21.4 20.4 10z"/><path fill="#FCA326" d="M20.4 10h-5.1l2.6-6.4c.1-.4.6-.4.7 0l1.8 6.4z"/></svg>`;
 
   // ---- configuration des raccourcis ----
@@ -19,7 +20,8 @@ const Objects=(()=>{
     { id:'journal',    href:'articles/index.html?type=journal',      icon:svgDoc,                              fx:.22, fy:.42 },
     { id:'conference', href:'articles/index.html?type=conference',   icon:svgConf,                             fx:.78, fy:.42 },
     { id:'members',    href:'members/index.html',                     icon:svgMembers,                          fx:.15, fy:.68 },
-    { id:'tops',       href:'app/index.html',                icon:'<img src="assets/tops.png" alt="">', fx:.38, fy:.85 },
+    { id:'tops',       href:'app/index.html',                icon:'<img src="assets/tops.svg" alt="">', fx:.38, fy:.85 },
+    { id:'help',       href:'help/index.html',                icon:svgHelp,                             fx:.50, fy:.62 },
     { id:'anr',        href:'https://anr.fr/Projet-ANR-23-CE22-0008',  icon:'<img src="assets/logo_anr.png" alt="">', external:true, bare:true, fx:.64, fy:.85 },
     { id:'gitlab',     href:'https://src.koda.cnrs.fr/3nbf9z2m/tops',  icon:svgGitlab, external:true,            fx:.85, fy:.68 },
     { id:'cnrs',       href:'https://www.cnrs.fr',                     icon:'<img src="assets/logo_cnrs.png" alt="">',  external:true, bare:true, fx:.14, fy:.12 },

@@ -1,5 +1,6 @@
 # never on the site: TOPS packages (sent by a personal link) and raw recordings
 *.zip
+!app/examples/*.zip
 raw/
 __pycache__/
 desktop.ini

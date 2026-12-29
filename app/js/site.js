@@ -1,5 +1,5 @@
 /* TOPS site: language (FR / EN), the film (one screen; scrolling moves the film forwards and backwards, still when
-   one stops; Play scrolls by itself at the speed of the film), the 3D view of step 3, download by code. */
+   one stops; Play scrolls by itself at the speed of the film), the 3D view of step 3, the request form. */
 (function () {
   'use strict';
 
@@ -7,16 +7,19 @@
   var T = {
     fr: {
       tagline: 'Optimisation énergétique de la topologie et de la forme d’une paroi de bâtiment',
-      lead: 'TOPS couple la simulation thermique d’un bâtiment (Domus) à un modèle fin de sa paroi, puis optimise la forme et la topologie de cette paroi. Le film qui suit parcourt l’application sur un cas réel : une rue de La Rochelle, de la scène urbaine aux champs de température dans la paroi optimale.',
-      home: 'Accueil', barTitle: 'L’application TOPS', dlJump: 'Télécharger', credit: 'William Dumontaud — LaSIE, La Rochelle Université · IUSTI, Aix-Marseille Université',
-      dlTitle: 'Télécharger TOPS', dlLabel: 'Code d’accès', dlPh: 'Code d’accès', dlBtn: 'Télécharger',
-      dlNote: 'Le code est personnel ; ses détenteurs sont prévenus des nouvelles versions.',
-      dlEmpty: 'Entrez le code que vous avez reçu.',
-      dlSoon: 'Le téléchargement par code sera ouvert prochainement.',
+      lead: 'TOPS couple la simulation thermique d’un bâtiment (EnergyPlus) à un modèle fin de sa paroi, puis optimise la forme et la topologie de cette paroi. Le film qui suit parcourt l’application sur un cas réel : une rue de La Rochelle, de la scène urbaine aux champs de température dans la paroi optimale.',
+      home: 'Accueil', barTitle: 'L’application TOPS', dlJump: 'Demander TOPS', help: 'Aide', capHelp: 'Cette partie dans l’aide', credit: 'William Dumontaud — LaSIE, La Rochelle Université · IUSTI, Aix-Marseille Université',
+      dlTitle: 'Demander TOPS', rqName: 'Nom', rqMail: 'E-mail', rqOrg: 'Établissement (facultatif)', rqMsg: 'Votre projet, en quelques mots',
+      dlBtn: 'Envoyer la demande', dlNote: 'Vos réponses servent seulement à vous répondre.',
+      rqEmpty: 'Il manque le nom, l’e-mail ou le message.', rqBad: 'Cette adresse e-mail semble incomplète.',
+      rqBusy: 'Envoi…', rqSent: 'Demande envoyée. La réponse arrivera par e-mail.', rqMailOpen: 'Votre messagerie s’ouvre avec la demande : il reste à l’envoyer.',
+      rqFail: 'La demande n’est pas partie. Réessayez dans un moment.', dlSoon: 'Les demandes ne sont pas encore ouvertes.',
+      filmNote: 'Film tourné avec la version 2026.11 : le bâtiment y est calculé par Domus, remplacé depuis par EnergyPlus. L’aspect de l’application a changé.',
+      example: 'Déjà TOPS ? Un calcul d’exemple à ouvrir avec Import… (4 Mo)',
       more: 'Parcourir l’application', watch: 'Lecture continue', play: 'Lecture', pause: 'Pause',
       scrollHint: 'Faites défiler pour avancer',
       s1t: 'Ouvrir TOPS',
-      s1p: 'TOPS s’ouvre comme une application de bureau. On choisit la co-simulation Domus : le bâtiment et sa paroi calculés ensemble, ici dans une rue de La Rochelle.',
+      s1p: 'TOPS s’ouvre comme une application de bureau. On choisit la co-simulation : le bâtiment et sa paroi calculés ensemble, ici dans une rue de La Rochelle.',
       s2t: 'Paramétrer la scène',
       s2p: 'Rangées de bâtiments, largeur de la rue, étages : le plan suit chaque changement. Le bouton à côté de Run écrit le fichier IDF et la vue 3D montre la nouvelle scène.',
       s3t: 'Se promener dans la vue 3D',
@@ -26,27 +29,30 @@
       s4t: 'Choisir la météo',
       s4p: 'Une fenêtre pour les stations météo du monde entier (17 000). Pour La Rochelle : le climat actuel, ou des climats futurs (RCP 8.5) tirés des projections de Copernicus, sur la période de son choix. On garde ici le climat actuel.',
       s5t: 'Optimiser la forme de la paroi',
-      s5p: 'En mode Optimisation, la paroi devient un dessin libre de deux matériaux (level-set). Un algorithme génétique cherche celui qui réduit le flux de chaleur à travers la face intérieure sur un an ; chaque essai est une co-simulation Domus. Run donne d’abord une estimation du temps ; le run complet (200 individus, 20 générations, 4 200 co-simulations) a tourné sur le cluster.',
+      s5p: 'En mode Optimisation, la paroi devient un dessin libre de deux matériaux (level-set). Un algorithme génétique cherche celui qui réduit le flux de chaleur à travers la face intérieure sur un an ; chaque essai est une co-simulation. Run donne d’abord une estimation du temps ; le run complet (200 individus, 20 générations, 4 200 co-simulations) a tourné sur le cluster.',
       s6t: 'Les résultats de l’optimisation',
       s6p: 'La convergence : de 700 kWh pour le mur plan à 180 kWh, soit −74 %. Puis le dessin optimal face à la référence, et les meilleurs au fil des générations. Un clic le charge dans le formulaire.',
       s7t: 'Simuler le cas optimal',
-      s7p: 'Le dessin optimal, en mode Simulation : trois jours de juillet, avec les champs de température et de flux dans la paroi. Domus (le bâtiment et la rue) et le modèle de paroi tournent ensemble, pas à pas.',
+      s7p: 'Le dessin optimal, en mode Simulation : trois jours de juillet, avec les champs de température et de flux dans la paroi. Le bâtiment, la rue et le modèle de paroi tournent ensemble, pas à pas.',
       s8t: 'Les champs dans la paroi',
-      s8p: 'Les résultats en plein écran : Domus (zones, puissance de refroidissement, flux de la façade), puis la température dans la paroi pendant les trois jours, bande par bande, fenêtres comprises. Le soleil chauffe la face extérieure le jour, le flux horizontal traverse la paroi ; enfin la part ensoleillée de la façade, aux mêmes instants.',
-      endP: 'Version 2026.11, avec le code d’accès qui vous a été transmis.', steps: 'Étapes'
+      s8p: 'Les résultats en plein écran : le bâtiment (zones, puissance de refroidissement, flux de la façade), puis la température dans la paroi pendant les trois jours, bande par bande, fenêtres comprises. Le soleil chauffe la face extérieure le jour, le flux horizontal traverse la paroi ; enfin la part ensoleillée de la façade, aux mêmes instants.',
+      endP: 'Version 2026.12, pour Windows et Linux. Dites qui vous êtes et ce que vous voulez en faire.', steps: 'Étapes'
     },
     en: {
       tagline: 'Energy optimisation of the topology and the shape of a building wall',
-      lead: 'TOPS couples the thermal simulation of a building (Domus) with a fine model of its wall, then optimises the shape and the topology of that wall. The film below goes through the application on a real case: a street of La Rochelle, from the urban scene to the temperature fields in the optimal wall.',
-      home: 'Home', barTitle: 'The TOPS application', dlJump: 'Download', credit: 'William Dumontaud — LaSIE, La Rochelle Université · IUSTI, Aix-Marseille University',
-      dlTitle: 'Download TOPS', dlLabel: 'Access code', dlPh: 'Access code', dlBtn: 'Download',
-      dlNote: 'The code is personal; its holders are told of new versions.',
-      dlEmpty: 'Enter the code you received.',
-      dlSoon: 'Download by code opens soon.',
+      lead: 'TOPS couples the thermal simulation of a building (EnergyPlus) with a fine model of its wall, then optimises the shape and the topology of that wall. The film below goes through the application on a real case: a street of La Rochelle, from the urban scene to the temperature fields in the optimal wall.',
+      home: 'Home', barTitle: 'The TOPS application', dlJump: 'Request TOPS', help: 'Help', capHelp: 'This part in the help', credit: 'William Dumontaud — LaSIE, La Rochelle Université · IUSTI, Aix-Marseille University',
+      dlTitle: 'Request TOPS', rqName: 'Name', rqMail: 'E-mail', rqOrg: 'Institution (optional)', rqMsg: 'Your project, in a few words',
+      dlBtn: 'Send the request', dlNote: 'Your answers are only used to reply to you.',
+      rqEmpty: 'The name, the e-mail or the message is missing.', rqBad: 'This e-mail address looks incomplete.',
+      rqBusy: 'Sending…', rqSent: 'Request sent. The answer will come by e-mail.', rqMailOpen: 'Your mail program opens with the request: send it from there.',
+      rqFail: 'The request was not sent. Try again in a moment.', dlSoon: 'Requests are not open yet.',
+      filmNote: 'Filmed with version 2026.11: the building is computed there by Domus, since replaced by EnergyPlus. The look of the application has changed.',
+      example: 'TOPS already? An example run to open with Import… (4 MB)',
       more: 'Go through the application', watch: 'Play through', play: 'Play', pause: 'Pause',
       scrollHint: 'Scroll to move on',
       s1t: 'Opening TOPS',
-      s1p: 'TOPS opens as a desktop application. We pick the Domus co-simulation: the building and its wall computed together, here in a street of La Rochelle.',
+      s1p: 'TOPS opens as a desktop application. We pick the co-simulation: the building and its wall computed together, here in a street of La Rochelle.',
       s2t: 'Setting up the scene',
       s2p: 'Rows of buildings, street width, floors: the plan follows every change. The button beside Run writes the IDF file and the 3D view shows the new scene.',
       s3t: 'Walking through the 3D view',
@@ -56,14 +62,14 @@
       s4t: 'Choosing the weather',
       s4p: 'One window for the weather stations of the whole world (17,000). For La Rochelle: the present climate, or future climates (RCP 8.5) made from the Copernicus projections, over the period of your choice. Here the present climate is kept.',
       s5t: 'Optimising the shape of the wall',
-      s5p: 'In Optimisation mode the wall becomes a free drawing of two materials (level-set). A genetic algorithm looks for the one that lowers the heat flux through the internal face over a year; each try is a Domus co-simulation. Run first gives an estimate of the time; the full run (200 individuals, 20 generations, 4,200 co-simulations) was done on the cluster.',
+      s5p: 'In Optimisation mode the wall becomes a free drawing of two materials (level-set). A genetic algorithm looks for the one that lowers the heat flux through the internal face over a year; each try is a co-simulation. Run first gives an estimate of the time; the full run (200 individuals, 20 generations, 4,200 co-simulations) was done on the cluster.',
       s6t: 'The results of the optimisation',
       s6p: 'The convergence: from 700 kWh for the plane wall to 180 kWh, −74 %. Then the optimal drawing against the reference, and the best ones generation after generation. One click loads it into the form.',
       s7t: 'Simulating the optimal case',
-      s7p: 'The optimal drawing in Simulation mode: three days of July, with the fields of temperature and heat flux in the wall. Domus (the building and the street) and the wall model run together, step by step.',
+      s7p: 'The optimal drawing in Simulation mode: three days of July, with the fields of temperature and heat flux in the wall. The building, the street and the wall model run together, step by step.',
       s8t: 'The fields in the wall',
-      s8p: 'The results on the whole screen: Domus (zones, cooling power, fluxes of the facade), then the temperature in the wall over the three days, band by band, windows included. The sun heats the outer face by day, the horizontal flux crosses the wall; last, the sunlit part of the facade at the same instants.',
-      endP: 'Version 2026.11, with the access code you were given.', steps: 'Steps'
+      s8p: 'The results on the whole screen: the building (zones, cooling power, fluxes of the facade), then the temperature in the wall over the three days, band by band, windows included. The sun heats the outer face by day, the horizontal flux crosses the wall; last, the sunlit part of the facade at the same instants.',
+      endP: 'Version 2026.12, for Windows and Linux. Say who you are and what you want to do with it.', steps: 'Steps'
     }
   };
   var store = {
@@ -82,6 +88,7 @@
     document.querySelectorAll('.lang button').forEach(function (b) { b.classList.toggle('on', b.dataset.lang === lang); });
     store.set('webpage.lang', lang);
     if (window.__filmLang) window.__filmLang();
+    if (window.__formLang) window.__formLang();
   };
   document.querySelectorAll('.lang button').forEach(function (b) { b.onclick = function () { setLang(b.dataset.lang); }; });
   setLang(lang);
@@ -104,7 +111,7 @@
     e.preventDefault();
     if (window.__film && window.__film.stop) window.__film.stop();
     window.scrollTo({top: dlBox.getBoundingClientRect().top + window.scrollY, behavior: 'instant'});
-    var inp = document.getElementById('dlCode');
+    var inp = document.getElementById('rqName');
     if (inp && !(window.matchMedia && matchMedia('(pointer: coarse)').matches)) inp.focus({preventScroll: true});
   });
 
@@ -165,7 +172,7 @@
         d.onclick = function (e) { e.preventDefault(); e.stopPropagation(); stopAuto(); seekTo(s.t0 + .01, true); };
         dots.appendChild(d);
       });
-      setMode(); layout(); ready = true; window.__filmLang();
+      setMode(); layout(); ready = true; window.__filmLang(); toHash();
       requestAnimationFrame(loop);
     };
     var layout = function () {
@@ -179,6 +186,14 @@
     var seekTo = function (t, smooth) {
       window.scrollTo({top: yOfT(t), behavior: smooth && !reduce ? 'smooth' : 'instant'});
     };
+    // address app/#<step> (the pages of the help): the film at the start of that step
+    var toHash = function () {
+      var s = segs.filter(function (x) { return '#' + x.id === location.hash; })[0];
+      if (!s) return;
+      try { history.scrollRestoration = 'manual'; } catch (e) { /* old browser */ }
+      setTimeout(function () { stopAuto(); seekTo(s.t0 + .2, false); }, 60);
+    };
+    window.addEventListener('hashchange', toHash);
     var segAt = function (t) {
       for (var i = segs.length - 1; i >= 0; i--) if (t >= segs[i].t0) return segs[i];
       return segs[0];
@@ -331,7 +346,7 @@
     };
 
     // ---- the cards, the dots, the track
-    var curK = -1, capIn = false;
+    var curK = -1, capIn = false, capHelp = cap.querySelector('.cap-help');
     var cards = function (s, local) {
       var t = T[lang];
       if (s.k !== curK) {
@@ -340,6 +355,7 @@
         cap.querySelector('.num').textContent = ('0' + (s.k + 1)).slice(-2);
         cap.querySelector('h2').textContent = t[s.st.dataset.t];
         cap.querySelector('.txt').textContent = t[s.st.dataset.p];
+        capHelp.href = '../help/index.html#m=xdomf90&' + s.st.dataset.help; capHelp.lastChild.textContent = t.help; capHelp.title = t.capHelp;
         dots.querySelectorAll('a').forEach(function (d, i) { d.classList.toggle('on', i === s.k); });
       }
       var from = s.kind === 'live' ? EXP : 0.15, on = pB || lc || (local >= from && local < from + CAP_S);
@@ -518,12 +534,29 @@
   })();
 
 
-  // ---------- download by code (the service behind is not open yet) ----------
-  var form = document.getElementById('dlForm'), note = document.getElementById('dlNote');
+  // ---------- request form: sent to the address behind the key of js/request.config.js, or by the mail of the visitor ----------
+  var form = document.getElementById('dlForm'), note = document.getElementById('dlNote'), btn = form.querySelector('.btn');
+  var RQ = window.TOPS_REQUEST || {}, said = '';
+  var say = function (k, warn) { said = k; note.textContent = T[lang][k]; note.classList.toggle('warn', !!warn); };
+  window.__formLang = function () { if (said) note.textContent = T[lang][said]; };
   form.addEventListener('submit', function (e) {
     e.preventDefault();
-    var code = form.code.value.trim();
-    note.classList.add('warn');
-    note.textContent = code ? T[lang].dlSoon : T[lang].dlEmpty;
+    var v = {}; ['name', 'email', 'organisation', 'message'].forEach(function (k) { v[k] = form.elements[k].value.trim(); });
+    if (!v.name || !v.email || !v.message) return say('rqEmpty', true);
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.email)) return say('rqBad', true);
+    if (RQ.key) {
+      btn.disabled = true; say('rqBusy');
+      v.access_key = RQ.key; v.subject = 'TOPS request: ' + v.name; v.from_name = 'TOPS'; v.language = lang;
+      if (form.elements.botcheck.checked) v.botcheck = true;
+      fetch('https://api.web3forms.com/submit', {method: 'POST', headers: {'Content-Type': 'application/json', Accept: 'application/json'}, body: JSON.stringify(v)})
+        .then(function (r) { return r.json(); })
+        .then(function (r) { if (!r.success) throw 0; form.reset(); say('rqSent'); })
+        .catch(function () { say('rqFail', true); })
+        .then(function () { btn.disabled = false; });
+    } else if (RQ.mail) {
+      location.href = 'mailto:' + RQ.mail + '?subject=' + encodeURIComponent('TOPS request: ' + v.name)
+        + '&body=' + encodeURIComponent([v.message, '', v.name, v.organisation, v.email].join('\r\n'));
+      say('rqMailOpen');
+    } else say('dlSoon', true);
   });
 })();

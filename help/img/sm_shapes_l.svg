@@ -1012,7 +1012,7 @@ L 164.529503 221.567969
 " style="fill: none; stroke: #c4b9a3; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="text_12">
-    <text style="font-size: 7.5px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: middle; fill: #6e685b" x="104.161082" y="26.575535" transform="rotate(-0 104.161082 26.575535)">d</text>
+    <text style="font-size: 7.5px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: start; fill: #6e685b" x="108.161082" y="40.5" transform="rotate(-0 108.161082 40.5)">d</text>
    </g>
    <g id="text_13">
     <text style="font-size: 7.5px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: start; fill: #6e685b" x="37.085059" y="23.474489" transform="rotate(-0 37.085059 23.474489)">p0, p1</text>
@@ -1978,7 +1978,7 @@ L 307.267281 221.567969
 " style="fill: none; stroke: #c4b9a3; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="text_20">
-    <text style="font-size: 7.5px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: middle; fill: #6e685b" x="246.89886" y="26.575535" transform="rotate(-0 246.89886 26.575535)">d</text>
+    <text style="font-size: 7.5px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: start; fill: #6e685b" x="250.898860" y="40.5" transform="rotate(-0 250.898860 40.5)">d</text>
    </g>
    <g id="text_21">
     <text style="font-size: 7.5px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: start; fill: #6e685b" x="179.822836" y="23.474489" transform="rotate(-0 179.822836 23.474489)">amplitude, steepness</text>
@@ -2972,7 +2972,7 @@ L 450.005059 221.567969
 " style="fill: none; stroke: #c4b9a3; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="text_28">
-    <text style="font-size: 7.5px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: middle; fill: #6e685b" x="403.051842" y="26.575535" transform="rotate(-0 403.051842 26.575535)">d</text>
+    <text style="font-size: 7.5px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: start; fill: #6e685b" x="407.051842" y="40.5" transform="rotate(-0 407.051842 40.5)">d</text>
    </g>
    <g id="text_29">
     <text style="font-size: 7.5px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: start; fill: #6e685b" x="322.560614" y="23.474489" transform="rotate(-0 322.560614 23.474489)">particles of the form</text>
